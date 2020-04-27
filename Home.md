@@ -13,8 +13,8 @@ Welcome to the Lightweight Data Structures wiki!
 ### Data Structures
 
 - [Grid](Grid)
+- [Heap](Heap)
 - [List](List)
 - [Map](Map)
-- [Priority Queue](Priority-Queue)
 - [Stack](Stack)
 - [Queue](Queue)
