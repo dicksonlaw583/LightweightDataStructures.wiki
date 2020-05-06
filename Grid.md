@@ -1,0 +1,43 @@
+## Classes
+
+### `Grid(width, height, ...)`
+
+A data structure that stores entries in a compact unit of set width and height, and allows access by x-y coordinates. Equivalent to [DS Grids](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/index.html).
+
+## Ported Methods
+
+- `add(x, y, val)`: See [`ds_grid_add(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add.html).
+- `addDisk(xm, ym, r, val)`: See [`ds_grid_add_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add_disk.html).
+- `addRegion(x1, y1, x2, y2, val)`: See [`ds_grid_add_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add_region.html).
+- `clear()`: See [`ds_grid_clear(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_clear.html).
+- `get(x, y)`: See [`ds_grid_get(id, x, y)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get.html).
+- `getDiskMax(xm, ym, r)`: See [`ds_grid_get_disk_max(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_max.html).
+- `getDiskMean(xm, ym, r)`: See [`ds_grid_get_disk_mean(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_mean.html).
+- `getDiskMin(xm, ym, r)`: See [`ds_grid_get_disk_min(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_min.html).
+- `getDiskSum(xm, ym, r)`: See [`ds_grid_get_disk_sum(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_sum.html).
+- `getMax(x1, y1, x2, y2)`: See [`ds_grid_get_max(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_max.html).
+- `getMean(x1, y1, x2, y2)`: See [`ds_grid_get_mean(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_mean.html).
+- `getMin(x1, y1, x2, y2)`: See [`ds_grid_get_min(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_min.html).
+- `getSum(x1, y1, x2, y2)`: See [`ds_grid_get_sum(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_sum.html).
+- `height()`: See [`ds_grid_height(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_height.html).
+- `multiply(x, y, val)`: See [`ds_grid_multiply(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply.html).
+- `multiplyDisk(xm, ym, r, val)`: See [`ds_grid_multiply_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply_disk.html).
+- `multiplyRegion(x1, y1, x2, y2, val)`: See [`ds_grid_multiply_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply_region.html).
+- `resize(w, h)`: See [`ds_grid_resize(id, w, h)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_resize.html).
+- `set(x, y, val)`: See [`ds_grid_set(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set.html).
+- `setDisk(xm, ym, r, val)`: See [`ds_grid_set_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_disk.html).
+- `setRegion(x1, y1, x2, y2, val)`: See [`ds_grid_set_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_region.html).
+- `shuffle()`: See [`ds_grid_shuffle(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_shuffle.html).
+- `sort(column, [ascending], [keyer], [comparer])`: See [`ds_grid_sort(id, col, ascending)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_sort.html).
+- `valueDiskExists(xm, ym, r, val)`: See [`ds_grid_value_disk_exists(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_exists.html).
+- `valueDiskX(xm, ym, r, val)`: See [`ds_grid_value_disk_x(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_x.html).
+- `valueDiskY(xm, ym, r, val)`: See [`ds_grid_value_disk_y(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_y.html).
+- `valueExists(x1, y1, x2, y2, val)`: See [`ds_grid_value_exists(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_exists.html).
+- `valueX(x1, y1, x2, y2, val)`: See [`ds_grid_value_x(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_x.html).
+- `valueY(x1, y1, x2, y2, val)`: See [`ds_grid_value_y(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_y.html).
+- `width()`: See [`ds_grid_width(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_width.html).
+
+## New Methods
+
+- `shuffleRows()`: Shuffle the rows of the grid, keeping those on the same row together.
+- `to2dArray()`: Return the grid's contents in 2D array form. *Note that this is a shallow conversion --- other grids nested inside will remain as grids in the returned array.*
