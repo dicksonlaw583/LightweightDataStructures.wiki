@@ -45,7 +45,7 @@ delete theStack; //optional
 This library is designed so that the lightweight replacements can be used the same way the built-in `ds_*` equivalents are, just without the manual destroys. Unless otherwise specified, all data structure functions built into GameMaker Studio 2 have equivalent methods with the same arguments and return values in this library, under this scheme:
 
 1. Remove the `ds_<type>_` prefix at the beginning of the function name
-2. camelCase the rest of the function name
+2. camelCase the rest of the function name, and replace `delete` with `remove`.
 3. Remove the first `id` argument and replace with a method call
 
 Here are some examples of analogous calls:
@@ -56,3 +56,4 @@ Here are some examples of analogous calls:
 | `ds_stack_pop(stackId)` | `stack.pop()` |
 | `ds_priority_find_value(pqId, "foo")` | `heap.findValue("foo")` |
 | `ds_queue_enqueue(queueId, 1, 2, 3)` | `queue.enqueue(1, 2, 3)` |
+| `ds_map_delete(mapId, "foo")` | `map.remove("foo")` |
