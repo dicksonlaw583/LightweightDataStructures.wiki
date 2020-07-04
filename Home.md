@@ -4,6 +4,7 @@ Welcome to the Lightweight Data Structures wiki!
 
 - [Installation](Installation)
 - [General Concepts](General-Concepts)
+- [Adding Other Types](Adding-Other-Types)
 - [Running the Test Suite](Running-the-Test-Suite)
 
 ## Function Listings
