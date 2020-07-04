@@ -14,7 +14,7 @@
 
 - `lds_encrypt(thing, [key], [encfunc])`: Return an encrypted data string representing the contents of the given value.
 - `lds_decrypt(datastr, [key], [decfunc])`: Return the restored result of the given data string.
-- `lds_save_encrypted(filename, thing, [key], [encfunc])`: Save and encrypt the data string representing the contents of the given value into a file.
+- `lds_save_encrypted(thing, filename, [key], [encfunc])`: Save and encrypt the data string representing the contents of the given value into a file.
 - `lds_load_encrypted(filename, [key], [decfunc])`: Return the restored result of the encrypted data string in the given file.
 
 ## Untyped Struct Functions
