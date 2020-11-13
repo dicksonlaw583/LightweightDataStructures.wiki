@@ -4,7 +4,7 @@
 
 A data structure that stores entries in a compact unit of set width and height, and allows access by x-y coordinates. Equivalent to [DS Grids](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/index.html).
 
-###`GridDiskIterator(grid, xm, ym, r)`
+### `GridDiskIterator(grid, xm, ym, r)`
 
 An iterator class designed to efficiently loop through the given disk region of the grid in linear time, skippping any points past the boundaries of the grid. It stores its current grid position in `x` and `y`, and its current value in `value`.
 
@@ -49,7 +49,7 @@ An iterator class designed to efficiently loop through the given rectangular reg
 - `setGridRegion(sourceGrid, x1, y1, x2, y2, xpos, ypos)`: See: [`ds_grid_set_grid_region(index, source, x1, y1, x2, y2, xpos, ypos)`](`http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_grid_region.html`).
 - `setRegion(x1, y1, x2, y2, val)`: See [`ds_grid_set_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_region.html).
 - `shuffle()`: See [`ds_grid_shuffle(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_shuffle.html).
-- `sort(column, [ascending], [keyer], [comparer])`: See [`ds_grid_sort(id, col, ascending)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_sort.html).
+- `sort(column, [ascending], [keyer], [comparer])`: See [`ds_grid_sort(id, col, ascending)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_sort.html). *Special: You can optionally specify a `keyer` method taking a value and returning the value in it to compare (e.g. `function(entry) { return entry.points; }` for sorting entries by points), and a `comparer` method taking two values `a` and `b` and returning true if `a > b` (e.g. `function(v1, v2) { return sqr(v1[0])+sqr(v1[1]) > sqr(v2[0])+sqr(v2[1]); }` for sorting 2D vectors by length).*
 - `valueDiskExists(xm, ym, r, val)`: See [`ds_grid_value_disk_exists(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_exists.html).
 - `valueDiskX(xm, ym, r, val)`: See [`ds_grid_value_disk_x(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_x.html).
 - `valueDiskY(xm, ym, r, val)`: See [`ds_grid_value_disk_y(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_y.html).
@@ -75,3 +75,4 @@ An iterator class designed to efficiently loop through the given rectangular reg
 - `regionIterator(x1, y1, x2, y2)`: Return a new `GridRegionIterator` set to track a rectangular region in this grid.
 - `shuffleRows()`: Shuffle the rows of the grid, keeping those on the same row together.
 - `to2dArray()`: Return the grid's contents in 2D array form. *Note that this is a shallow conversion --- other grids nested inside will remain as grids in the returned array.*
+
