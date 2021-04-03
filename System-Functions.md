@@ -1,7 +1,7 @@
 ## General Notes
 
 - `thing` can be any lightweight data structure or basic type (e.g. array, untyped struct, number, string, undefined).
-- Functions supporting encryption can optionally take a `key` parameter for the encryption key, and an `encfunc` method for the encryption function. These hook into [the encryption scripts in JSON Structs](https://github.com/dicksonlaw583/JsonStruct/wiki/Function-Listings).
+- Functions supporting encryption can optionally take a `key` parameter for the encryption key, and an `encfunc` method for the encryption function.
 
 ## Plaintext Functions
 
