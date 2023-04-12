@@ -2,19 +2,19 @@
 
 ### `Stack(...)`
 
-A standard last-in-first-out data structure. See [DS Stacks](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/index.html).
+A standard last-in-first-out data structure. See [DS Stacks](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Stacks%2FDS_Stacks.htm).
 
 ## Ported Methods
 
-- `clear()`: See [`ds_stack_clear(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_clear.html).
-- `copy(source)`: See [`ds_stack_copy(id, source)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_copy.html).
-- `empty()`: See [`ds_stack_empty(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_empty.html).
-- `pop()`: See [`ds_stack_pop(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_top.html).
-- `push(val, ...)`: See [`ds_stack_push(id, val, ...)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_push.html).
-- `read(datastr)`: See [`ds_stack_read(id, str)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_read.html).
-- `size()`: See [`ds_stack_size(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_size.html).
-- `top()`: See [`ds_stack_top(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_top.html).
-- `write()`: SEe [`ds_stack_write(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/ds_stack_write.html).
+- `clear()`: See [`ds_stack_clear(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_clear.htm).
+- `copy(source)`: See [`ds_stack_copy(id, source)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_copy.htm).
+- `empty()`: See [`ds_stack_empty(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_empty.htm).
+- `pop()`: See [`ds_stack_pop(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_top.htm).
+- `push(val, ...)`: See [`ds_stack_push(id, val, ...)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_push.htm).
+- `read(datastr)`: See [`ds_stack_read(id, str)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_read.htm).
+- `size()`: See [`ds_stack_size(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_size.htm).
+- `top()`: See [`ds_stack_top(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_top.htm).
+- `write()`: SEe [`ds_stack_write(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Stacks%252Fds_stack_write.htm).
 
 ## Aliases
 

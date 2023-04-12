@@ -1,6 +1,6 @@
 ## Running the Test Suite
 
-The source code of this library contains a self-testing suite. Simply clone the repository, open it in GameMaker Studio 2.3+, and run using F5 or F6. A passing result should result in a green background and no other popups. If you are running from the IDE, there will also be a debug message reading `Lightweight Data Structure tests done in xxx ms.`.
+The source code of this library contains a self-testing suite. Simply clone the repository, open it in GameMaker Studio 2.3.7+, and run using F5 or F6. A passing result should result in a green background and no other popups. If you are running from the IDE, there will also be a debug message reading `Lightweight Data Structure tests done in xxx ms.`.
 
 ## Contributing to the Test Suite
 

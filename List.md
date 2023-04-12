@@ -2,7 +2,7 @@
 
 ### `List(...)`
 
-A data structure that stores entries sequentially and dynamically adjusts its size. Equivalent to [DS Lists](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/index.html).
+A data structure that stores entries sequentially and dynamically adjusts its size. Equivalent to [DS Lists](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Lists%2FDS_Lists.htm).
 
 ### `ListIterator(list)`
 
@@ -22,21 +22,21 @@ for (var i = list.iterator(); i.hasNext(); i.next()) {
 
 ## Ported Methods
 
-- `add(...)`: See [`ds_list_add(id, val, ...)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_add.html).
-- `clear()`: See [`ds_list_clear(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_clear.html).
-- `copy(sourceList)`: See [`ds_list_copy(id, source)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_copy.html).
-- `empty()`: See [`ds_list_empty(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_empty.html).
-- `findIndex(val)`: See [`ds_list_find_index(id, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_find_index.html).
-- `findValue(pos)`: See [`ds_list_find_value(id, pos)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_find_value.html).
-- `insert(pos, val)`: See [`ds_list_insert(id, pos, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_insert.html).
-- `read(datastr)`: See [`ds_list_read(id, str)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_read.html).
-- `remove(pos)`: See [`ds_list_delete(id, pos)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_delete.html).
-- `replace(pos, val)`: See [`ds_list_replace(id, pos, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_replace.html).
-- `set(pos, val)`: See [`ds_list_set(id, pos, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_set.html).
-- `shuffle()`: See [`ds_list_shuffle(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_shuffle.html).
-- `sort([ascend], [keyer], [comparer])`: See [`ds_list_sort(id, ascend)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_sort.html). *Special: You can optionally specify a `keyer` method taking a value and returning the value in it to compare (e.g. `function(entry) { return entry.points; }` for sorting a list of entries by points), and a `comparer` method taking two values `a` and `b` and returning true if `a > b` (e.g. `function(v1, v2) { return sqr(v1[0])+sqr(v1[1]) > sqr(v2[0])+sqr(v2[1]); }` for sorting a list of 2D vectors by length).*
-- `size()`: See [`ds_list_size(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_size.html).
-- `write()`: See [`ds_list_write(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/ds_list_write.html).
+- `add(...)`: See [`ds_list_add(id, val, ...)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_add.htm).
+- `clear()`: See [`ds_list_clear(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_clear.htm).
+- `copy(sourceList)`: See [`ds_list_copy(id, source)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_copy.htm).
+- `empty()`: See [`ds_list_empty(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_empty.htm).
+- `findIndex(val)`: See [`ds_list_find_index(id, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_find_index.htm).
+- `findValue(pos)`: See [`ds_list_find_value(id, pos)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_find_value.htm).
+- `insert(pos, val)`: See [`ds_list_insert(id, pos, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_insert.htm).
+- `read(datastr)`: See [`ds_list_read(id, str)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_read.htm).
+- `remove(pos)`: See [`ds_list_delete(id, pos)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_delete.htm).
+- `replace(pos, val)`: See [`ds_list_replace(id, pos, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_replace.htm).
+- `set(pos, val)`: See [`ds_list_set(id, pos, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_set.htm).
+- `shuffle()`: See [`ds_list_shuffle(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_shuffle.htm).
+- `sort([ascend], [keyer], [comparer])`: See [`ds_list_sort(id, ascend)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_sort.htm). *Special: You can optionally specify a `keyer` method taking a value and returning the value in it to compare (e.g. `function(entry) { return entry.points; }` for sorting a list of entries by points), and a `comparer` method taking two values `a` and `b` and returning true if `a > b` (e.g. `function(v1, v2) { return sqr(v1[0])+sqr(v1[1]) > sqr(v2[0])+sqr(v2[1]); }` for sorting a list of 2D vectors by length).*
+- `size()`: See [`ds_list_size(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_size.htm).
+- `write()`: See [`ds_list_write(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Lists%252Fds_list_write.htm).
 
 ## Aliases
 

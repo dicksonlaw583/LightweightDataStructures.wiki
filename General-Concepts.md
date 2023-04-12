@@ -2,12 +2,12 @@
 
 This library provides struct-and-array-based "lightweight" implementations for these built-in data structures:
 
-- `Grid()` (for [DS Grids](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/index.html))
-- `Heap()` (for [DS Priority Queues](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20priority%20queues/index.html))
-- `List()` (for [DS Lists](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20lists/index.html))
-- `Map()` (for [DS Maps](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20maps/index.html))
-- `Queue()` (for [DS Queues](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20queues/index.html))
-- `Stack()` (for [DS Stacks](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20stacks/index.html))
+- `Grid()` (for [DS Grids](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Grids%2FDS_Grids.htm))
+- `Heap()` (for [DS Priority Queues](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Priority_Queues%2FDS_Priority_Queues.htm))
+- `List()` (for [DS Lists](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Lists%2FDS_Lists.htm))
+- `Map()` (for [DS Maps](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Maps%2FDS_Maps.htm))
+- `Queue()` (for [DS Queues](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Queues%2FDS_Queues.htm))
+- `Stack()` (for [DS Stacks](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Stacks%2FDS_Stacks.htm))
 
 ### Creating Lightweight Data Structures
 

@@ -2,7 +2,7 @@
 
 ### `Grid(width, height, ...)`
 
-A data structure that stores entries in a compact unit of set width and height, and allows access by x-y coordinates. Equivalent to [DS Grids](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/index.html).
+A data structure that stores entries in a compact unit of set width and height, and allows access by x-y coordinates. Equivalent to [DS Grids](https://manual.yoyogames.com/#t=GameMaker_Language%2FGML_Reference%2FData_Structures%2FDS_Grids%2FDS_Grids.htm).
 
 ### `GridDiskIterator(grid, xm, ym, r)`
 
@@ -22,42 +22,42 @@ An iterator class designed to efficiently loop through the given rectangular reg
 
 ## Ported Methods
 
-- `add(x, y, val)`: See [`ds_grid_add(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add.html).
-- `addDisk(xm, ym, r, val)`: See [`ds_grid_add_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add_disk.html).
-- `addGridRegion(sourceGrid, x1, y1, x2, y2, xpos, ypos)`: See [`ds_grid_add_grid_region(index, source, x1, y1, x2, y2, xpos, ypos);`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add_grid_region.html).
-- `addRegion(x1, y1, x2, y2, val)`: See [`ds_grid_add_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_add_region.html).
-- `clear()`: See [`ds_grid_clear(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_clear.html).
-- `copy(sourceGrid)`: See [`ds_grid_copy(id, source)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_copy.html).
-- `get(x, y)`: See [`ds_grid_get(id, x, y)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get.html).
-- `getDiskMax(xm, ym, r)`: See [`ds_grid_get_disk_max(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_max.html).
-- `getDiskMean(xm, ym, r)`: See [`ds_grid_get_disk_mean(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_mean.html).
-- `getDiskMin(xm, ym, r)`: See [`ds_grid_get_disk_min(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_min.html).
-- `getDiskSum(xm, ym, r)`: See [`ds_grid_get_disk_sum(id, xm, ym, r)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_disk_sum.html).
-- `getMax(x1, y1, x2, y2)`: See [`ds_grid_get_max(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_max.html).
-- `getMean(x1, y1, x2, y2)`: See [`ds_grid_get_mean(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_mean.html).
-- `getMin(x1, y1, x2, y2)`: See [`ds_grid_get_min(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_min.html).
-- `getSum(x1, y1, x2, y2)`: See [`ds_grid_get_sum(id, x1, y1, x2, y2)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_get_sum.html).
-- `height()`: See [`ds_grid_height(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_height.html).
-- `multiply(x, y, val)`: See [`ds_grid_multiply(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply.html).
-- `multiplyDisk(xm, ym, r, val)`: See [`ds_grid_multiply_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply_disk.html).
-- `multiplyGridRegion(sourceGrid, x1, y1, x2, y2)`: See [`ds_grid_multiply_grid_region(index, source, x1, y1, x2, y2, xpos, ypos);`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply_grid_region.html).
-- `multiplyRegion(x1, y1, x2, y2, val)`: See [`ds_grid_multiply_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_multiply_region.html).
-- `read(datastr)`: See [`ds_grid_read(id, string)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_read.html).
-- `resize(w, h)`: See [`ds_grid_resize(id, w, h)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_resize.html).
-- `set(x, y, val)`: See [`ds_grid_set(id, x, y, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set.html).
-- `setDisk(xm, ym, r, val)`: See [`ds_grid_set_disk(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_disk.html).
-- `setGridRegion(sourceGrid, x1, y1, x2, y2, xpos, ypos)`: See: [`ds_grid_set_grid_region(index, source, x1, y1, x2, y2, xpos, ypos)`](`http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_grid_region.html`).
-- `setRegion(x1, y1, x2, y2, val)`: See [`ds_grid_set_region(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_set_region.html).
-- `shuffle()`: See [`ds_grid_shuffle(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_shuffle.html).
-- `sort(column, [ascending], [keyer], [comparer])`: See [`ds_grid_sort(id, col, ascending)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_sort.html). *Special: You can optionally specify a `keyer` method taking a value and returning the value in it to compare (e.g. `function(entry) { return entry.points; }` for sorting entries by points), and a `comparer` method taking two values `a` and `b` and returning true if `a > b` (e.g. `function(v1, v2) { return sqr(v1[0])+sqr(v1[1]) > sqr(v2[0])+sqr(v2[1]); }` for sorting 2D vectors by length).*
-- `valueDiskExists(xm, ym, r, val)`: See [`ds_grid_value_disk_exists(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_exists.html).
-- `valueDiskX(xm, ym, r, val)`: See [`ds_grid_value_disk_x(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_x.html).
-- `valueDiskY(xm, ym, r, val)`: See [`ds_grid_value_disk_y(id, xm, ym, r, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_disk_y.html).
-- `valueExists(x1, y1, x2, y2, val)`: See [`ds_grid_value_exists(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_exists.html).
-- `valueX(x1, y1, x2, y2, val)`: See [`ds_grid_value_x(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_x.html).
-- `valueY(x1, y1, x2, y2, val)`: See [`ds_grid_value_y(id, x1, y1, x2, y2, val)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_value_y.html).
-- `width()`: See [`ds_grid_width(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_width.html).
-- `write()`: See [`ds_grid_write(id)`](http://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/data_structures/ds%20grids/ds_grid_write.html).
+- `add(x, y, val)`: See [`ds_grid_add(id, x, y, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_add.htm).
+- `addDisk(xm, ym, r, val)`: See [`ds_grid_add_disk(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_add_disk.htm).
+- `addGridRegion(sourceGrid, x1, y1, x2, y2, xpos, ypos)`: See [`ds_grid_add_grid_region(index, source, x1, y1, x2, y2, xpos, ypos);`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_add_grid_region.htm).
+- `addRegion(x1, y1, x2, y2, val)`: See [`ds_grid_add_region(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_add_region.htm).
+- `clear()`: See [`ds_grid_clear(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_clear.htm).
+- `copy(sourceGrid)`: See [`ds_grid_copy(id, source)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_copy.htm).
+- `get(x, y)`: See [`ds_grid_get(id, x, y)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get.htm).
+- `getDiskMax(xm, ym, r)`: See [`ds_grid_get_disk_max(id, xm, ym, r)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_disk_max.htm).
+- `getDiskMean(xm, ym, r)`: See [`ds_grid_get_disk_mean(id, xm, ym, r)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_disk_mean.htm).
+- `getDiskMin(xm, ym, r)`: See [`ds_grid_get_disk_min(id, xm, ym, r)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_disk_min.htm).
+- `getDiskSum(xm, ym, r)`: See [`ds_grid_get_disk_sum(id, xm, ym, r)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_disk_sum.htm).
+- `getMax(x1, y1, x2, y2)`: See [`ds_grid_get_max(id, x1, y1, x2, y2)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_max.htm).
+- `getMean(x1, y1, x2, y2)`: See [`ds_grid_get_mean(id, x1, y1, x2, y2)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_mean.htm).
+- `getMin(x1, y1, x2, y2)`: See [`ds_grid_get_min(id, x1, y1, x2, y2)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_min.htm).
+- `getSum(x1, y1, x2, y2)`: See [`ds_grid_get_sum(id, x1, y1, x2, y2)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_get_sum.htm).
+- `height()`: See [`ds_grid_height(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_height.htm).
+- `multiply(x, y, val)`: See [`ds_grid_multiply(id, x, y, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_multiply.htm).
+- `multiplyDisk(xm, ym, r, val)`: See [`ds_grid_multiply_disk(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_multiply_disk.htm).
+- `multiplyGridRegion(sourceGrid, x1, y1, x2, y2)`: See [`ds_grid_multiply_grid_region(index, source, x1, y1, x2, y2, xpos, ypos);`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_multiply_grid_region.htm).
+- `multiplyRegion(x1, y1, x2, y2, val)`: See [`ds_grid_multiply_region(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_multiply_region.htm).
+- `read(datastr)`: See [`ds_grid_read(id, string)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_read.htm).
+- `resize(w, h)`: See [`ds_grid_resize(id, w, h)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_resize.htm).
+- `set(x, y, val)`: See [`ds_grid_set(id, x, y, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_set.htm).
+- `setDisk(xm, ym, r, val)`: See [`ds_grid_set_disk(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_set_disk.htm).
+- `setGridRegion(sourceGrid, x1, y1, x2, y2, xpos, ypos)`: See: [`ds_grid_set_grid_region(index, source, x1, y1, x2, y2, xpos, ypos)`](`https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_set_grid_region.htm`).
+- `setRegion(x1, y1, x2, y2, val)`: See [`ds_grid_set_region(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_set_region.htm).
+- `shuffle()`: See [`ds_grid_shuffle(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_shuffle.htm).
+- `sort(column, [ascending], [keyer], [comparer])`: See [`ds_grid_sort(id, col, ascending)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_sort.htm). *Special: You can optionally specify a `keyer` method taking a value and returning the value in it to compare (e.g. `function(entry) { return entry.points; }` for sorting entries by points), and a `comparer` method taking two values `a` and `b` and returning true if `a > b` (e.g. `function(v1, v2) { return sqr(v1[0])+sqr(v1[1]) > sqr(v2[0])+sqr(v2[1]); }` for sorting 2D vectors by length).*
+- `valueDiskExists(xm, ym, r, val)`: See [`ds_grid_value_disk_exists(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_disk_exists.htm).
+- `valueDiskX(xm, ym, r, val)`: See [`ds_grid_value_disk_x(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_disk_x.htm).
+- `valueDiskY(xm, ym, r, val)`: See [`ds_grid_value_disk_y(id, xm, ym, r, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_disk_y.htm).
+- `valueExists(x1, y1, x2, y2, val)`: See [`ds_grid_value_exists(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_exists.htm).
+- `valueX(x1, y1, x2, y2, val)`: See [`ds_grid_value_x(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_x.htm).
+- `valueY(x1, y1, x2, y2, val)`: See [`ds_grid_value_y(id, x1, y1, x2, y2, val)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_value_y.htm).
+- `width()`: See [`ds_grid_width(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_width.htm).
+- `write()`: See [`ds_grid_write(id)`](https://manual.yoyogames.com/#t=GameMaker_Language%252FGML_Reference%252FData_Structures%252FDS_Grids%252Fds_grid_write.htm).
 
 ## New Methods
 
