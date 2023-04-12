@@ -20,11 +20,11 @@
 ## Untyped Struct Functions
 
 - `lds_reduce(thing)`: Return a representation of the given value in terms of GML basic types (array, untyped struct, number, string, undefined).
-- `lds_expand(thing, data)`: Restore the GML basic type representation back into `thing` and overwrite it.
+- `lds_expand(data)`: Restore the GML basic type representation and return the result.
 
 ## Copying Functions
 
 - `lds_copy(target, source)`: Shallow-copy data from the source array, untyped struct or lightweight data structure to the target.
 - `lds_copy_deep(target, source)`: Recursively copy data from the source array, untyped struct or lightweight data structure to the target, making clones of all nested content if applicable.
 - `lds_clone(thing)`: Return a shallow clone of the given array, untyped struct or lightweight data structure.
-- `lds_clone_deep(thing)`: Return a deep clone of the given array, untyped struct or lightweight data structure, making full recursive clones of all neseted content if applicable.
+- `lds_clone_deep(thing)`: Return a deep clone of the given array, untyped struct or lightweight data structure, making full recursive clones of all nested content if applicable.
